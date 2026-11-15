@@ -1,29 +1,33 @@
-<h1 align="center">Hi I am Rahul Gupta</h1>
-<h3 align="center">A passionate Computer Science Engineer from India</h3>
+# Rahul Gupta
 
-<p align="right"> <img src="https://komarev.com/ghpvc/?username=rahulrgd&label=Profile%20views&color=0e75b6&style=flat" alt="rahulrgd" /> </p>
+**Java Backend Developer · IoT & Real-Time Data Platforms** · Pune, India
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rahulrgd" alt="rahulrgd" /></a> </p>
+I build Java and Spring Boot backends that keep working under real load: device telemetry over MQTT, billing
+that never posts a payment twice, and multi-tenant business systems. 3+ years of experience; currently a
+Software Engineer at AVICS.
 
+📝 **Blog & portfolio:** [portfolio-rahul-gupta.blogspot.com](https://portfolio-rahul-gupta.blogspot.com/) ·
+💼 [LinkedIn](https://www.linkedin.com/in/rahulrgd21/) · ✉️ rahulrgd21@gmail.com
 
+## Case studies
 
-<img align="right" alt="coding" width="400" src="https://media2.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+- [Load-testing an IoT platform with 3,000 simulated energy meters](https://portfolio-rahul-gupta.blogspot.com/2026/11/load-testing-iot-platform-with-3000.html) — gateway-mode simulator, p95 lag ≈ 1 s at 50 msg/s
+- [Making prepaid recharges safe: row locks and idempotency keys in Spring Boot](https://portfolio-rahul-gupta.blogspot.com/2026/11/making-prepaid-recharges-safe-row-locks.html)
+- [Access control in a multi-tenant Spring Boot ERP](https://portfolio-rahul-gupta.blogspot.com/2026/11/access-control-in-multi-tenant-spring.html)
+- [Three GNOME Shell extensions, one rule: never take the desktop down](https://portfolio-rahul-gupta.blogspot.com/2026/11/three-gnome-shell-extensions-one-rule.html)
+- [Two years of freelancing: what shipping software for paying users taught me](https://portfolio-rahul-gupta.blogspot.com/2026/11/two-years-of-freelancing-what-shipping.html)
 
-- 🔭 I’m currently working on **Job-Tracker**
+## Open source
 
-- 🌱 I’m currently learning **Microservices**
+| Project | What it is |
+|---|---|
+| [screen-recorder-gnome](https://github.com/Rahulrgd/screen-recorder-gnome) | Screen recorder in the GNOME top panel: area / monitor / full screen, system audio + mic, pause & resume, GPU encoding |
+| [focusflow-gnome](https://github.com/Rahulrgd/focusflow-gnome) | Pomodoro timers per topic with daily, weekly and monthly stats |
+| [bgm-player-gnome](https://github.com/Rahulrgd/bgm-player-gnome) | Background music player in the top panel, with MPRIS media keys |
+| [Job-Tracker](https://github.com/Rahulrgd/Job-Tracker) | Full-stack job-application tracker: Spring Boot + Spring Security backend, [React front end](https://github.com/Rahulrgd/Job-Tracker-Front-End), [Chrome extension](https://github.com/Rahulrgd/Job-Tracker-Extension) |
 
-- 🤝 I’m looking for help with **SpringBoot and React**
+## Stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rahulrgd&show_icons=true&locale=en&layout=compact" alt="rahulrgd" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rahulrgd&show_icons=true&locale=en" alt="rahulrgd" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rahulrgd&" alt="rahulrgd" /></p>
+**Daily:** Java 21 · Spring Boot 3 · Spring Data JPA / Hibernate · REST · PostgreSQL · MySQL · Angular · TypeScript · Git · Linux
+**In production projects:** MQTT · Modbus · ThingsBoard · TimescaleDB · Flyway · Spring Security (JWT) · Python · Docker · Prometheus
+**Also:** Apache Kafka · React · Spring WebFlux · GNOME Shell extensions (GJS)
