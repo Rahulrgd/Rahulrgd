@@ -3,7 +3,7 @@
 **Java Backend Developer · IoT & Real-Time Data Platforms** · Pune, India
 
 I build Java and Spring Boot backends that keep working under real load: device telemetry over MQTT, billing
-that never posts a payment twice, and multi-tenant business systems. 3+ years of experience; currently a
+that never posts a payment twice, and multi-tenant business systems. 1.5+ years of experience; currently a
 Software Engineer at AVICS.
 
 📝 **Blog & portfolio:** [portfolio-rahul-gupta.blogspot.com](https://portfolio-rahul-gupta.blogspot.com/) ·
