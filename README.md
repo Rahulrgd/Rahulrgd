@@ -7,7 +7,7 @@ that never posts a payment twice, and multi-tenant business systems. 1.5+ years 
 Software Engineer at AVICS.
 
 📝 **Blog & portfolio:** [portfolio-rahul-gupta.blogspot.com](https://portfolio-rahul-gupta.blogspot.com/) ·
-💼 [LinkedIn](https://www.linkedin.com/in/rahulrgd21/) · ✉️ rahulrgd21@gmail.com
+💼 [LinkedIn](https://www.linkedin.com/in/rahulguptaspringboot/) · ✉️ rahulrgd21@gmail.com
 
 ## Case studies
 
